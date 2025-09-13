@@ -1,0 +1,63 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price": "$9.99/month",
+      "features": [
+        "Up to 5 projects",
+        "10GB storage",
+        "Email support",
+        "Basic analytics"
+      ],
+      "description": "Perfect for individuals and small teams getting started."
+    },
+    {
+      "id": "pro",
+      "name": "Pro Plan",
+      "price": "$29.99/month",
+      "features": [
+        "Unlimited projects",
+        "100GB storage",
+        "Priority support",
+        "Advanced analytics",
+        "Custom integrations",
+        "Team collaboration"
+      ],
+      "description": "Ideal for growing businesses and professional teams."
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Plan",
+      "price": "$99.99/month",
+      "features": [
+        "Unlimited everything",
+        "1TB storage",
+        "24/7 phone support",
+        "Custom analytics",
+        "White-label options",
+        "Advanced security",
+        "Dedicated account manager"
+      ],
+      "description": "Comprehensive solution for large organizations."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I change my plan anytime?",
+      "answer": "Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes, we offer a 14-day free trial for all plans. No credit card required."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards, PayPal, and bank transfers for Enterprise plans."
+    },
+    {
+      "question": "Can I cancel my subscription?",
+      "answer": "Yes, you can cancel your subscription at any time. You'll continue to have access until the end of your billing period."
+    }
+  ]
+}
